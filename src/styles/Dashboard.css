@@ -61,6 +61,7 @@
   font-weight: 600;
 
   overflow: hidden;
+<<<<<<< HEAD
 
   text-align: left;
 }
@@ -70,6 +71,8 @@
   background: #1c2735;
 
   border-color: #26708f;
+=======
+>>>>>>> dea178a9762431f11e383dbe47b88582b56e38ef
 }
 
 .profile-button span {
@@ -118,6 +121,7 @@
   color: #26708f;
 }
 
+<<<<<<< HEAD
 .filter-group {
   display: flex;
   flex-direction: column;
@@ -194,6 +198,8 @@
   font-weight: 700;
 }
 
+=======
+>>>>>>> dea178a9762431f11e383dbe47b88582b56e38ef
 /* =========================
    ACCIONES
 ========================= */
@@ -236,6 +242,7 @@
   border-color: #554b17;
 }
 
+<<<<<<< HEAD
 .sidebar-btn:disabled {
   opacity: 0.7;
 
@@ -252,6 +259,8 @@
   }
 }
 
+=======
+>>>>>>> dea178a9762431f11e383dbe47b88582b56e38ef
 /* Botón crear */
 
 .sidebar-btn:nth-child(2) {
@@ -501,6 +510,7 @@
   border-color: #344255;
 }
 
+<<<<<<< HEAD
 .lobby-card.joined {
   border-color: #26708f;
 }
@@ -513,6 +523,8 @@
   letter-spacing: 1px;
 }
 
+=======
+>>>>>>> dea178a9762431f11e383dbe47b88582b56e38ef
 /* =========================
    ENCABEZADO DE TARJETA
 ========================= */
@@ -655,6 +667,7 @@
   background: #ae9600;
 }
 
+<<<<<<< HEAD
 .join-btn.leave {
   background: #201617;
 
@@ -667,6 +680,8 @@
   background: #291a1a;
 }
 
+=======
+>>>>>>> dea178a9762431f11e383dbe47b88582b56e38ef
 .join-btn:disabled {
   background: #303947;
 
@@ -702,6 +717,7 @@
 }
 
 /* =========================
+<<<<<<< HEAD
    ESTADO VACÍO
 ========================= */
 
@@ -1171,6 +1187,8 @@
 }
 
 /* =========================
+=======
+>>>>>>> dea178a9762431f11e383dbe47b88582b56e38ef
    RESPONSIVE
 ========================= */
 
@@ -1216,6 +1234,7 @@
     padding: 7px;
   }
 
+<<<<<<< HEAD
   .filter-group {
     position: relative;
   }
@@ -1235,6 +1254,8 @@
     border: 1px solid #273241;
   }
 
+=======
+>>>>>>> dea178a9762431f11e383dbe47b88582b56e38ef
   .sidebar-actions {
     flex-direction: row;
 
@@ -1302,6 +1323,7 @@
   .lobbies-grid {
     grid-template-columns: 1fr;
   }
+<<<<<<< HEAD
 }
 /* Estado de conexión con el servidor */
 .connection-status.offline {
@@ -1312,3 +1334,6 @@
 .connection-status.offline svg {
   color: #c06a6a;
 }
+=======
+}
+>>>>>>> dea178a9762431f11e383dbe47b88582b56e38ef

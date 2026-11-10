@@ -39,6 +39,7 @@ export const loginUser = (identifier, password) =>
 export const logoutUser = () => request("/auth/logout/", { method: "POST" });
 
 export const getMe = () => request("/auth/me/");
+<<<<<<< HEAD
 
 // ---------- Lobbies ----------
 
@@ -57,3 +58,5 @@ export const joinLobbyByCode = (code, password = "") =>
 
 export const leaveLobby = (id) =>
   request(`/lobbies/${id}/leave/`, { method: "POST" });
+=======
+>>>>>>> dea178a9762431f11e383dbe47b88582b56e38ef

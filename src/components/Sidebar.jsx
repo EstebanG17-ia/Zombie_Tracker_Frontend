@@ -1,4 +1,7 @@
+<<<<<<< HEAD
 import { useState } from "react";
+=======
+>>>>>>> dea178a9762431f11e383dbe47b88582b56e38ef
 import {
   UserRound,
   Gamepad2,
@@ -8,6 +11,7 @@ import {
   Plus,
   UsersRound,
   LogOut,
+<<<<<<< HEAD
   ChevronDown,
 } from "lucide-react";
 import { FILTER_LABELS } from "../data/lobbyOptions";
@@ -42,10 +46,16 @@ function Sidebar({
     setOpenFilter(null);
   };
 
+=======
+} from "lucide-react";
+
+function Sidebar({ user, onLogout }) {
+>>>>>>> dea178a9762431f11e383dbe47b88582b56e38ef
   return (
     <aside className="sidebar">
       <div className="sidebar-top">
         <div className="sidebar-heading">
+<<<<<<< HEAD
           <button
             className={`profile-button ${profileActive ? "active" : ""}`}
             onClick={() => {
@@ -102,21 +112,56 @@ function Sidebar({
                 </div>
               );
             })}
+=======
+          <div className="profile-button">
+            <UserRound size={20} />
+            <span>{user.username}</span>
+          </div>
+
+          <div className="filter-buttons">
+            <button className="filter-btn">
+              <Gamepad2 size={18} />
+              <span>Juego</span>
+            </button>
+
+            <button className="filter-btn">
+              <Layers3 size={18} />
+              <span>Modo</span>
+            </button>
+
+            <button className="filter-btn">
+              <Monitor size={18} />
+              <span>Plataforma</span>
+            </button>
+>>>>>>> dea178a9762431f11e383dbe47b88582b56e38ef
           </div>
         </div>
 
         <div className="sidebar-actions">
+<<<<<<< HEAD
           <button className="sidebar-btn" onClick={onRefresh} disabled={refreshing}>
             <RefreshCw size={19} className={refreshing ? "spinning" : ""} />
             <span>{refreshing ? "Actualizando..." : "Actualizar"}</span>
           </button>
 
           <button className="sidebar-btn" onClick={onCreate}>
+=======
+          <button className="sidebar-btn">
+            <RefreshCw size={19} />
+            <span>Actualizar</span>
+          </button>
+
+          <button className="sidebar-btn">
+>>>>>>> dea178a9762431f11e383dbe47b88582b56e38ef
             <Plus size={19} />
             <span>Crear lobby</span>
           </button>
 
+<<<<<<< HEAD
           <button className="sidebar-btn" onClick={onJoin}>
+=======
+          <button className="sidebar-btn">
+>>>>>>> dea178a9762431f11e383dbe47b88582b56e38ef
             <UsersRound size={19} />
             <span>Unirse</span>
           </button>
@@ -133,4 +178,8 @@ function Sidebar({
   );
 }
 
+<<<<<<< HEAD
 export default Sidebar;
+=======
+export default Sidebar;
+>>>>>>> dea178a9762431f11e383dbe47b88582b56e38ef
